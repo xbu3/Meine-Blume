@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d19">
+<title>For you ♡</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    min-height: 100svh; overflow: hidden; display: grid; place-items: center;
+    background:
+      radial-gradient(ellipse at 50% 43%, rgba(88,48,101,.22), transparent 42%),
+      radial-gradient(ellipse at 50% 100%, rgba(87,26,55,.12), transparent 48%),
+      #100d19;
+    color: #f6eaf4; font-family: Georgia, "Times New Roman", serif;
+  }
+  .scene { position: relative; width: min(100vw, 680px); height: min(100svh, 900px); min-height: 620px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding: 24px 12px 30px; }
+  .stars { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+  .star { position:absolute; width:2px; height:2px; border-radius:50%; background:#ead9f2; opacity:.35; animation: twinkle 3.8s ease-in-out infinite alternate; }
+  .star:nth-child(3n) { animation-delay: -1.7s; }
+  .star:nth-child(4n) { width:3px; height:3px; opacity:.22; animation-delay:-2.6s; }
+  @keyframes twinkle { from { opacity:.12; transform:scale(.7) } to { opacity:.75; transform:scale(1.35) } }
+  h1 { z-index:2; margin: 0 0 4px; font-size: clamp(27px, 6vw, 39px); font-weight:400; letter-spacing:.04em; color:#f4dff0; text-shadow:0 0 24px rgba(219,151,205,.18); }
+  .sub { z-index:2; margin:0; font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:#bba8c3; opacity:.78; }
+  .bouquet-wrap { position:relative; width:min(96vw, 610px); aspect-ratio: 4 / 5; margin-top:10px; perspective:1100px; }
+  .bouquet { width:100%; height:100%; transform-style:preserve-3d; transform-origin:50% 58%; animation: turn 42s linear infinite; filter: drop-shadow(0 24px 26px rgba(0,0,0,.38)); }
+  @keyframes turn {
+    from { transform: rotateY(0deg) rotateZ(-.5deg) }
+    to { transform: rotateY(360deg) rotateZ(-.5deg) }
+  }
+  .petal { stroke-width:3.2; stroke-linecap:round; stroke-linejoin:round; }
+  .line { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .stem { stroke:#66856a; stroke-width:5; }
+  .leaf { fill:#243d36; stroke:#77977a; stroke-width:2.5; }
+  .wrap { fill:url(#paper); stroke:#b99bb8; stroke-width:2.4; }
+  .wrapline { fill:none; stroke:#d8bad2; stroke-width:2; opacity:.7; }
+  .ribbon { fill:none; stroke:#a33c62; stroke-width:12; stroke-linecap:round; stroke-linejoin:round; }
+  .ribbon-hi { fill:none; stroke:#e58ba9; stroke-width:2.3; opacity:.8; stroke-linecap:round; }
+  .center { fill:#f0c77a; stroke:#f8e4ae; stroke-width:1.5; }
+  .stamen { stroke:#e9bd78; stroke-width:2.3; stroke-linecap:round; }
+  .heart { position:absolute; bottom:24px; color:#c98ba9; font-size:17px; opacity:.8; animation: pulse 3s ease-in-out infinite; }
+  @keyframes pulse { 50% { transform:scale(1.18); opacity:1 } }
+  @media (max-height:700px) { .scene { min-height:0; padding-top:12px; } .bouquet-wrap { width:min(82vw, 480px); } h1 { font-size:27px; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; } }
+</style>
+</head>
+<body>
+<main class="scene" aria-label="A bouquet of lilies">
+  <div class="stars" aria-hidden="true">
+    <i class="star" style="left:12%;top:15%"></i><i class="star" style="left:82%;top:12%"></i>
+    <i class="star" style="left:22%;top:35%"></i><i class="star" style="left:91%;top:39%"></i>
+    <i class="star" style="left:8%;top:58%"></i><i class="star" style="left:76%;top:65%"></i>
+    <i class="star" style="left:34%;top:8%"></i><i class="star" style="left:63%;top:23%"></i>
+    <i class="star" style="left:17%;top:78%"></i><i class="star" style="left:88%;top:83%"></i>
+    <i class="star" style="left:49%;top:13%"></i><i class="star" style="left:57%;top:76%"></i>
+    <i class="star" style="left:4%;top:29%"></i><i class="star" style="left:96%;top:55%"></i>
+  </div>
+  <h1>For you</h1>
+  <p class="sub">a little something, with love</p>
+
+  <div class="bouquet-wrap">
+  <svg class="bouquet" viewBox="0 0 600 750" role="img" aria-label="An illustrated bouquet of red, white and violet lilies tied with a ribbon">
+    <defs>
+      <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#59405d"/><stop offset=".48" stop-color="#34263f"/><stop offset="1" stop-color="#211b30"/>
+      </linearGradient>
+      <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f17b83"/><stop offset=".52" stop-color="#b52d53"/><stop offset="1" stop-color="#651d45"/></linearGradient>
+      <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff7f2"/><stop offset=".58" stop-color="#e8d5e6"/><stop offset="1" stop-color="#ad8cac"/></linearGradient>
+      <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9a5dc"/><stop offset=".5" stop-color="#86529b"/><stop offset="1" stop-color="#4b315f"/></linearGradient>
+      <g id="lily-red">
+        <g fill="url(#red)" stroke="#f3a0a0" class="petal">
+          <path d="M0 0 C-65 -28 -90 -94 -42 -125 C-12 -101 -5 -48 0 0Z"/>
+          <path d="M0 0 C-22 -72 -4 -139 35 -139 C57 -96 32 -40 0 0Z"/>
+          <path d="M0 0 C28 -70 83 -113 112 -78 C105 -28 49 -4 0 0Z"/>
+          <path d="M0 0 C66 -5 125 29 108 72 C59 78 20 38 0 0Z"/>
+          <path d="M0 0 C35 43 38 105 -7 119 C-43 85 -28 35 0 0Z"/>
+          <path d="M0 0 C-45 48 -103 53 -117 10 C-91 -30 -36 -25 0 0Z"/>
+        </g>
+        <g class="line" stroke="#f7b0a7" stroke-width="2" opacity=".85">
+          <path d="M0 -5 Q-42 -62 -47 -108 M2 -5 Q13 -70 31 -119 M5 -2 Q62 -48 96 -69 M3 5 Q63 20 97 55 M-2 7 Q-6 65 -6 102 M-5 2 Q-68 9 -102 16"/>
+        </g>
+        <g class="stamen"><path d="M0 0 Q-9 -36 -23 -58 M0 0 Q8 -39 16 -64 M0 0 Q31 -27 43 -43"/><circle class="center" cx="-23" cy="-58" r="4"/><circle class="center" cx="16" cy="-64" r="4"/><circle class="center" cx="43" cy="-43" r="4"/></g>
+      </g>
+      <g id="lily-white">
+        <g fill="url(#white)" stroke="#fff5f2" class="petal">
+          <path d="M0 0 C-64 -30 -89 -92 -44 -122 C-10 -99 -7 -43 0 0Z"/>
+          <path d="M0 0 C-20 -74 0 -139 38 -135 C56 -91 31 -39 0 0Z"/>
+          <path d="M0 0 C35 -67 85 -107 112 -71 C102 -25 51 -2 0 0Z"/>
+          <path d="M0 0 C65 -2 117 32 102 74 C55 75 19 37 0 0Z"/>
+          <path d="M0 0 C39 43 36 101 -8 116 C-42 83 -26 35 0 0Z"/>
+          <path d="M0 0 C-47 48 -101 51 -115 9 C-89 -30 -36 -25 0 0Z"/>
+        </g>
+        <g class="line" stroke="#b58db3" stroke-width="2" opacity=".75"><path d="M0 -5 Q-42 -62 -48 -105 M2 -5 Q14 -73 31 -115 M5 -2 Q63 -47 96 -64 M3 5 Q62 20 92 55 M-2 7 Q-7 63 -7 99 M-5 2 Q-66 10 -101 15"/></g>
+        <g class="stamen"><path d="M0 0 Q-9 -36 -23 -58 M0 0 Q8 -39 16 -64 M0 0 Q31 -27 43 -43"/><circle class="center" cx="-23" cy="-58" r="4"/><circle class="center" cx="16" cy="-64" r="4"/><circle class="center" cx="43" cy="-43" r="4"/></g>
+      </g>
+      <g id="lily-purple">
+        <g fill="url(#purple)" stroke="#dcb4df" class="petal">
+          <path d="M0 0 C-65 -28 -90 -94 -42 -125 C-12 -101 -5 -48 0 0Z"/>
+          <path d="M0 0 C-22 -72 -4 -139 35 -139 C57 -96 32 -40 0 0Z"/>
+          <path d="M0 0 C28 -70 83 -113 112 -78 C105 -28 49 -4 0 0Z"/>
+          <path d="M0 0 C66 -5 125 29 108 72 C59 78 20 38 0 0Z"/>
+          <path d="M0 0 C35 43 38 105 -7 119 C-43 85 -28 35 0 0Z"/>
+          <path d="M0 0 C-45 48 -103 53 -117 10 C-91 -30 -36 -25 0 0Z"/>
+        </g>
+        <g class="line" stroke="#efc8ef" stroke-width="2" opacity=".8"><path d="M0 -5 Q-42 -62 -47 -108 M2 -5 Q13 -70 31 -119 M5 -2 Q62 -48 96 -69 M3 5 Q63 20 97 55 M-2 7 Q-6 65 -6 102 M-5 2 Q-68 9 -102 16"/></g>
+        <g class="stamen"><path d="M0 0 Q-9 -36 -23 -58 M0 0 Q8 -39 16 -64 M0 0 Q31 -27 43 -43"/><circle class="center" cx="-23" cy="-58" r="4"/><circle class="center" cx="16" cy="-64" r="4"/><circle class="center" cx="43" cy="-43" r="4"/></g>
+      </g>
+    </defs>
+
+    <!-- Stems and leaves -->
+    <g class="line stem">
+      <path d="M300 390 Q286 520 270 680"/><path d="M300 390 Q320 520 335 680"/>
+      <path d="M300 390 Q245 520 220 682"/><path d="M300 390 Q365 520 390 682"/>
+      <path d="M300 390 Q300 530 300 690"/><path d="M300 390 Q190 500 170 670"/>
+    </g>
+    <g>
+      <path class="leaf" d="M280 510 Q190 430 135 472 Q186 532 280 510Z"/>
+      <path class="line" stroke="#88a58a" stroke-width="2" d="M145 478 Q210 493 278 510"/>
+      <path class="leaf" d="M322 535 Q405 444 467 472 Q418 540 322 535Z"/>
+      <path class="line" stroke="#88a58a" stroke-width="2" d="M457 480 Q390 510 324 535"/>
+      <path class="leaf" d="M245 580 Q160 535 118 575 Q173 619 245 580Z"/>
+      <path class="line" stroke="#88a58a" stroke-width="2" d="M126 580 Q190 584 242 580"/>
+      <path class="leaf" d="M355 590 Q434 526 481 560 Q432 612 355 590Z"/>
+      <path class="line" stroke="#88a58a" stroke-width="2" d="M472 566 Q414 588 358 590"/>
+    </g>
+
+    <!-- Flower heads, layered from back to front -->
+    <g transform="translate(190 250) rotate(-20) scale(.78)"><use href="#lily-purple"/></g>
+    <g transform="translate(410 240) rotate(19) scale(.78)"><use href="#lily-white"/></g>
+    <g transform="translate(300 165) rotate(-2) scale(.88)"><use href="#lily-red"/></g>
+    <g transform="translate(145 365) rotate(-34) scale(.68)"><use href="#lily-white"/></g>
+    <g transform="translate(455 365) rotate(31) scale(.68)"><use href="#lily-purple"/></g>
+    <g transform="translate(300 335) rotate(4) scale(.82)"><use href="#lily-red"/></g>
+
+    <!-- Bouquet paper -->
+    <path class="wrap" d="M105 390 Q300 455 495 390 L389 680 Q300 724 211 680Z"/>
+    <path class="wrapline" d="M105 390 Q180 520 211 680 M495 390 Q420 520 389 680 M190 430 Q270 570 300 710 M410 430 Q330 570 300 710"/>
+    <path class="wrapline" d="M145 415 Q300 480 455 415"/>
+    <path class="ribbon" d="M235 535 Q300 558 365 535 M300 548 Q265 600 226 586 Q211 562 250 551 M302 548 Q345 600 383 581 Q390 558 350 548"/>
+    <path class="ribbon-hi" d="M240 538 Q300 557 360 538 M300 554 Q267 594 233 583 M305 554 Q345 592 377 579"/>
+    <path d="M287 545 Q267 612 255 651 Q292 637 310 562Z" fill="#8f3158" stroke="#e58ba9" stroke-width="2"/>
+    <path d="M313 545 Q333 610 351 646 Q315 637 296 561Z" fill="#8f3158" stroke="#e58ba9" stroke-width="2"/>
+    <path d="M300 538 Q315 521 330 539 Q329 559 300 565 Q274 557 275 539 Q287 523 300 538Z" fill="#b94c70" stroke="#f0a3b6" stroke-width="2"/>
+  </svg>
+  </div>
+  <div class="heart" aria-hidden="true">♡</div>
+</main>
+</body>
+</html>
